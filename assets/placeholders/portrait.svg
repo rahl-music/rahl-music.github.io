@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="RAHL portrait placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101C30"/>
+      <stop offset="55%" stop-color="#090F1B"/>
+      <stop offset="100%" stop-color="#05070C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="32%" r="45%">
+      <stop offset="0%" stop-color="#829BBF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#829BBF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <circle cx="400" cy="340" r="118" fill="none" stroke="#C5CBD5" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M250 760c28-118 86-176 150-176s122 58 150 176" fill="none" stroke="#C5CBD5" stroke-opacity="0.28" stroke-width="1.5"/>
+  <text x="400" y="900" text-anchor="middle" fill="#C5CBD5" font-family="Georgia, serif" font-size="42" letter-spacing="18">RAHL</text>
+  <text x="400" y="940" text-anchor="middle" fill="#929CAC" font-family="Arial, sans-serif" font-size="14" letter-spacing="4">PORTRAIT PENDING</text>
+</svg>

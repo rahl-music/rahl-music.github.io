@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Artwork placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15243B"/>
+      <stop offset="100%" stop-color="#05070C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#g)"/>
+  <rect x="48" y="48" width="704" height="704" fill="none" stroke="#C5CBD5" stroke-opacity="0.25"/>
+  <text x="400" y="420" text-anchor="middle" fill="#E7EAF0" font-family="Georgia, serif" font-size="64" letter-spacing="16">RAHL</text>
+</svg>
