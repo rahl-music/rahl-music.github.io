@@ -1,4 +1,4 @@
-﻿name: Publish static site
+name: Publish static site
 
 on:
   push:

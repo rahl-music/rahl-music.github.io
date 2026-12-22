@@ -2,14 +2,14 @@
   "settings": {
     "schema_version": 1,
     "created_at": "2026-12-13T00:00:00Z",
-    "updated_at": "2026-12-13T00:00:00Z",
+    "updated_at": "2026-12-22T20:39:02Z",
     "site_name": "RAHL",
     "seo_title": "RAHL | Official Artist Website",
     "seo_description": "Official website of RAHL, an independent music artist from Abu Dhabi creating cinematic synth-pop, alternative R&B and heartfelt ballads in Urdu and English.",
     "canonical_base_url": "https://rahl-music.github.io",
     "logo": "",
     "favicon": "/assets/brand/favicon-32.png",
-    "og_image": "/uploads/artwork/bichhad-k-bhi.jpg",
+    "og_image": "/uploads/artwork/aao-chalein.jpg",
     "footer_text": "Independent music artist based in Abu Dhabi, UAE.",
     "copyright_year": 2026,
     "contact_email": "synthbeatstudio@gmail.com",
@@ -56,7 +56,7 @@
   "artist": {
     "schema_version": 1,
     "created_at": "2026-12-13T00:00:00Z",
-    "updated_at": "2026-12-13T11:24:31Z",
+    "updated_at": "2026-12-22T20:39:04Z",
     "name": "RAHL",
     "tagline": "Some feelings don't need words.",
     "location": "Abu Dhabi, UAE",
@@ -75,7 +75,7 @@
       "Urdu",
       "English"
     ],
-    "profile_image": "/uploads/profile/youtube-avatar.jpg",
+    "profile_image": "/uploads/profile/spotify-artist.jpg",
     "cover_image": "/uploads/artwork/darmiyaan.jpg",
     "photographs": [],
     "credits": "Original music created, produced and released independently. Selected production credits list SynthBeatStudio where verified on official releases.",
@@ -187,7 +187,7 @@
   "gallery": {
     "schema_version": 1,
     "created_at": "2026-12-13T00:00:00Z",
-    "updated_at": "2026-12-13T11:24:40Z",
+    "updated_at": "2026-12-22T20:39:04Z",
     "categories": [
       "Portrait",
       "Artwork",
@@ -201,9 +201,94 @@
         "description": "Official cover artwork from verified RAHL releases.",
         "category": "Artwork",
         "order": 1
+      },
+      {
+        "id": "album-portraits",
+        "title": "Artist Photographs",
+        "description": "Official RAHL artist photos from Spotify and YouTube.",
+        "category": "Portrait",
+        "order": 2
       }
     ],
     "photos": [
+      {
+        "id": "photo-spotify-artist",
+        "album_id": "album-portraits",
+        "src": "/uploads/profile/spotify-artist.jpg",
+        "caption": "RAHL — official Spotify artist photo",
+        "category": "Portrait",
+        "featured": true,
+        "alt": "Official RAHL artist photo from Spotify",
+        "source": "spotify",
+        "order": 1,
+        "created_at": "2026-12-22T20:39:04Z",
+        "updated_at": "2026-12-22T20:39:04Z"
+      },
+      {
+        "id": "photo-youtube-avatar",
+        "album_id": "album-portraits",
+        "src": "/uploads/profile/youtube-avatar.jpg",
+        "caption": "RAHL — official YouTube artist photo",
+        "category": "Portrait",
+        "featured": true,
+        "alt": "Official RAHL artist photo from YouTube",
+        "source": "youtube",
+        "order": 2,
+        "created_at": "2026-12-22T20:39:04Z",
+        "updated_at": "2026-12-22T20:39:04Z"
+      },
+      {
+        "id": "photo-youtube-banner",
+        "album_id": "album-portraits",
+        "src": "/uploads/profile/youtube-banner.jpg",
+        "caption": "RAHL — official YouTube channel artwork",
+        "category": "Press",
+        "featured": true,
+        "alt": "Official RAHL YouTube channel artwork",
+        "source": "youtube",
+        "order": 3,
+        "created_at": "2026-12-22T20:39:04Z",
+        "updated_at": "2026-12-22T20:39:04Z"
+      },
+      {
+        "id": "photo-aao-chalein",
+        "album_id": "album-artwork",
+        "src": "/uploads/artwork/aao-chalein.jpg",
+        "caption": "Aao Chalein — official release artwork",
+        "category": "Artwork",
+        "featured": true,
+        "alt": "Aao Chalein official release artwork by RAHL",
+        "source": "spotify",
+        "order": 4,
+        "created_at": "2026-12-22T20:39:04Z",
+        "updated_at": "2026-12-22T20:39:04Z"
+      },
+      {
+        "id": "photo-tu-hi-tu",
+        "album_id": "album-artwork",
+        "src": "/uploads/artwork/tu-hi-tu.jpg",
+        "caption": "Tu Hi Tu — official release artwork",
+        "category": "Artwork",
+        "featured": true,
+        "alt": "Tu Hi Tu official release artwork by RAHL",
+        "source": "spotify",
+        "order": 5,
+        "created_at": "2026-12-22T20:39:04Z",
+        "updated_at": "2026-12-22T20:39:04Z"
+      },
+      {
+        "id": "photo-sitamgar",
+        "album_id": "album-artwork",
+        "src": "/uploads/artwork/sitamgar.jpg",
+        "caption": "Sitamgar — official release artwork",
+        "category": "Artwork",
+        "featured": true,
+        "alt": "Sitamgar official release artwork by RAHL",
+        "source": "spotify",
+        "order": 6,
+        "created_at": "2026-12-22T20:39:04Z",
+        "updated_at": "2026-12-22T20:39:04Z"
+      },
       {
         "id": "photo-aahista",
         "album_id": "album-artwork",
@@ -211,10 +296,11 @@
         "caption": "Aahista — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 1,
+        "order": 7,
         "alt": "Aahista official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "updated_at": "2026-12-13T00:00:00Z",
+        "source": "spotify"
       },
       {
         "id": "photo-aahista-unplugged",
@@ -223,10 +309,11 @@
         "caption": "Aahista (Unplugged) — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 2,
+        "order": 8,
         "alt": "Aahista Unplugged official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "updated_at": "2026-12-13T00:00:00Z",
+        "source": "spotify"
       },
       {
         "id": "photo-dil-e-veeraan",
@@ -235,10 +322,11 @@
         "caption": "Dil-e-Veeraa'n — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 3,
+        "order": 9,
         "alt": "Dil-e-Veeraa'n official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "updated_at": "2026-12-13T00:00:00Z",
+        "source": "spotify"
       },
       {
         "id": "photo-afsaanay",
@@ -247,10 +335,11 @@
         "caption": "Afsaanay — official release artwork",
         "category": "Artwork",
         "featured": false,
-        "order": 4,
+        "order": 10,
         "alt": "Afsaanay official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "updated_at": "2026-12-13T00:00:00Z",
+        "source": "spotify"
       },
       {
         "id": "photo-o-jaanaa",
@@ -259,10 +348,11 @@
         "caption": "O' Jaanaa — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 5,
+        "order": 11,
         "alt": "O' Jaanaa official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "updated_at": "2026-12-13T00:00:00Z",
+        "source": "spotify"
       },
       {
         "id": "photo-darmiyaan",
@@ -271,10 +361,11 @@
         "caption": "Darmiyaan — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 6,
+        "order": 12,
         "alt": "Darmiyaan official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "updated_at": "2026-12-13T00:00:00Z",
+        "source": "spotify"
       },
       {
         "id": "photo-bichhad-k-bhi",
@@ -283,10 +374,11 @@
         "caption": "Bichhad K Bhi — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 7,
+        "order": 13,
         "alt": "Bichhad K Bhi official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "updated_at": "2026-12-13T00:00:00Z",
+        "source": "spotify"
       }
     ]
   },
@@ -309,8 +401,8 @@
   "discography": {
     "schema_version": 1,
     "created_at": "2026-12-13T00:00:00Z",
-    "updated_at": "2026-12-13T00:00:00Z",
-    "notes": "Master catalogue index. Singles and albums remain the source of truth; this file stores display order and catalogue metadata.",
+    "updated_at": "2026-12-22T20:39:02Z",
+    "notes": "Release order follows the live Spotify catalogue. Admin JSON is an optional overlay.",
     "release_types": [
       "single",
       "ep",
@@ -319,36 +411,37 @@
       "other"
     ],
     "order": [
+      "aao-chalein",
+      "tu-hi-tu",
+      "sitamgar",
       "bichhad-k-bhi",
       "darmiyaan",
       "o-jaanaa",
-      "afsaanay",
       "dil-e-veeraan",
+      "afsaanay",
       "aahista-unplugged",
       "aahista"
     ],
     "pending_review_titles": [
-      "Sitamgar",
       "Faasla",
       "Lahaasil",
       "Brown Eyes",
       "Bikhra",
-      "Ghazal-e-Jaanaan",
-      "Tu Hi Tu"
+      "Ghazal-e-Jaanaan"
     ],
     "pending_review_note": "These titles were listed as starting references or appear as upcoming video titles, but were not verified as current catalogue releases with complete platform data. They are not published until confirmed in Admin."
   },
   "catalog": {
-    "synced_at": "2026-12-13T12:17:34Z",
+    "synced_at": "2026-12-22T20:39:02Z",
     "sources": {
       "apple_music": {
         "ok": true,
-        "count": 7
+        "count": 9
       },
       "spotify": {
         "ok": true,
         "mode": "public_catalogue",
-        "count": 7
+        "count": 10
       },
       "youtube": {
         "ok": true,
@@ -356,6 +449,147 @@
       }
     },
     "releases": [
+      {
+        "id": "aao-chalein",
+        "title": "Aao Chalein",
+        "artist": "RAHL",
+        "release_type": "single",
+        "release_date": "2026-12-23",
+        "track_count": 1,
+        "duration": "4:49",
+        "genre": "",
+        "description": "",
+        "lyrics": "",
+        "credits": "",
+        "artwork": "/uploads/artwork/aao-chalein.jpg",
+        "featured": true,
+        "visible": true,
+        "order": 0,
+        "needs_review": false,
+        "platforms": {
+          "spotify": "https://open.spotify.com/album/7augGqV3Rc8YiHEGkfOZoo",
+          "apple_music": "",
+          "youtube": "",
+          "youtube_music": "",
+          "other": []
+        },
+        "spotify_album_id": "7augGqV3Rc8YiHEGkfOZoo",
+        "spotify_track_url": "https://open.spotify.com/track/5OjXrnFNVlo41xrywmNTRk",
+        "tracks": [
+          {
+            "title": "Aao Chalein",
+            "duration": "4:49",
+            "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/5OjXrnFNVlo41xrywmNTRk"
+          }
+        ],
+        "live": true,
+        "source": "spotify_public"
+      },
+      {
+        "id": "tu-hi-tu",
+        "title": "Tu Hi Tu",
+        "artist": "RAHL",
+        "release_type": "single",
+        "release_date": "2026-12-18",
+        "track_count": 1,
+        "duration": "6:22",
+        "genre": "Alternative",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "artwork": "/uploads/artwork/tu-hi-tu.jpg",
+        "featured": true,
+        "visible": true,
+        "order": 0,
+        "needs_review": false,
+        "platforms": {
+          "spotify": "https://open.spotify.com/album/4yMcxDtKUdwu5FCmIIWVuV",
+          "apple_music": "https://music.apple.com/us/album/tu-hi-tu-single/6842336309",
+          "youtube": "https://www.youtube.com/watch?v=1fxd34xsiuM",
+          "youtube_music": "",
+          "other": []
+        },
+        "spotify_album_id": "4yMcxDtKUdwu5FCmIIWVuV",
+        "spotify_track_url": "https://open.spotify.com/track/5ltgvFNGVhLOyINCrxsrfP",
+        "tracks": [
+          {
+            "title": "Tu Hi Tu",
+            "duration": "6:22",
+            "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/5ltgvFNGVhLOyINCrxsrfP",
+            "apple_track_url": "https://music.apple.com/us/album/tu-hi-tu/6842336309?i=6842336310&uo=4"
+          }
+        ],
+        "live": true,
+        "source": "spotify_public"
+      },
+      {
+        "id": "sitamgar",
+        "title": "Sitamgar",
+        "artist": "RAHL",
+        "release_type": "ep",
+        "release_date": "2026-12-15",
+        "track_count": 5,
+        "duration": "4:22",
+        "genre": "Alternative",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "artwork": "/uploads/artwork/sitamgar.jpg",
+        "featured": true,
+        "visible": true,
+        "order": 0,
+        "needs_review": false,
+        "platforms": {
+          "spotify": "https://open.spotify.com/album/1bEyMRdEISjhy2ZZ6UsXQK",
+          "apple_music": "https://music.apple.com/us/album/sitamgar-ep/6846609820",
+          "youtube": "",
+          "youtube_music": "",
+          "other": []
+        },
+        "spotify_album_id": "1bEyMRdEISjhy2ZZ6UsXQK",
+        "spotify_track_url": "https://open.spotify.com/track/577Hb5iGSe2y85sJ53YnyR",
+        "tracks": [
+          {
+            "title": "Kuch Toh Hai",
+            "duration": "4:22",
+            "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/577Hb5iGSe2y85sJ53YnyR",
+            "apple_track_url": "https://music.apple.com/us/album/kuch-toh-hai/6846609820?i=6846609821&uo=4"
+          },
+          {
+            "title": "Tera Hisaab",
+            "duration": "4:56",
+            "track_number": 2,
+            "spotify_track_url": "https://open.spotify.com/track/7mzgwI4UfvGdP0ASK13Cq2",
+            "apple_track_url": "https://music.apple.com/us/album/tera-hisaab/6846609820?i=6846609823&uo=4"
+          },
+          {
+            "title": "Sitamgar",
+            "duration": "5:53",
+            "track_number": 3,
+            "spotify_track_url": "https://open.spotify.com/track/4VImam9xwgzCxUqQlCNfAw",
+            "apple_track_url": "https://music.apple.com/us/album/sitamgar/6846609820?i=6846609824&uo=4"
+          },
+          {
+            "title": "Bekhabar",
+            "duration": "4:41",
+            "track_number": 4,
+            "spotify_track_url": "https://open.spotify.com/track/3Fa9Gp5fUsXPLZfmyu3BOh",
+            "apple_track_url": "https://music.apple.com/us/album/bekhabar/6846609820?i=6846609826&uo=4"
+          },
+          {
+            "title": "Ajnabi",
+            "duration": "5:05",
+            "track_number": 5,
+            "spotify_track_url": "https://open.spotify.com/track/1iY7DzKtBiFciShqaXFeSU",
+            "apple_track_url": "https://music.apple.com/us/album/ajnabi/6846609820?i=6846609828&uo=4"
+          }
+        ],
+        "live": true,
+        "source": "spotify_public"
+      },
       {
         "id": "bichhad-k-bhi",
         "title": "Bichhad K Bhi",
@@ -380,17 +614,19 @@
           "youtube_music": "",
           "other": []
         },
+        "spotify_album_id": "20z7cKiGEm9EPPqQum97Rh",
         "spotify_track_url": "https://open.spotify.com/track/3tR5DY3FhW7dz8MfQKBSab",
         "tracks": [
           {
             "title": "Bichhad K Bhi",
             "duration": "5:31",
             "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/3tR5DY3FhW7dz8MfQKBSab",
             "apple_track_url": "https://music.apple.com/us/album/bichhad-k-bhi/6841049921?i=6841050102&uo=4"
           }
         ],
         "live": true,
-        "source": "apple_music"
+        "source": "spotify_public"
       },
       {
         "id": "darmiyaan",
@@ -416,17 +652,19 @@
           "youtube_music": "",
           "other": []
         },
+        "spotify_album_id": "6NZD7UcICGSafpR9S564Sg",
         "spotify_track_url": "https://open.spotify.com/track/3BcwyuafIIWDlLYdehtis4",
         "tracks": [
           {
             "title": "Darmiyaan",
             "duration": "5:16",
             "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/3BcwyuafIIWDlLYdehtis4",
             "apple_track_url": "https://music.apple.com/us/album/darmiyaan/6839807299?i=6839807300&uo=4"
           }
         ],
         "live": true,
-        "source": "apple_music"
+        "source": "spotify_public"
       },
       {
         "id": "o-jaanaa",
@@ -452,53 +690,19 @@
           "youtube_music": "",
           "other": []
         },
+        "spotify_album_id": "3V1Syoj1zeLm206oZ6wk9p",
         "spotify_track_url": "https://open.spotify.com/track/5cdRVud0UyXsFcTGxHGWcq",
         "tracks": [
           {
             "title": "O' Jaanaa",
             "duration": "5:42",
             "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/5cdRVud0UyXsFcTGxHGWcq",
             "apple_track_url": "https://music.apple.com/us/album/o-jaanaa/6836388546?i=6836388547&uo=4"
           }
         ],
         "live": true,
-        "source": "apple_music"
-      },
-      {
-        "id": "afsaanay",
-        "title": "Afsaanay",
-        "artist": "RAHL",
-        "release_type": "single",
-        "release_date": "2026-11-20",
-        "track_count": 1,
-        "duration": "4:22",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
-        "artwork": "/uploads/artwork/afsaanay.jpg",
-        "featured": true,
-        "visible": true,
-        "order": 4,
-        "needs_review": false,
-        "platforms": {
-          "spotify": "https://open.spotify.com/album/4rtjfkOzo1XMCJgY2CdYUw",
-          "apple_music": "https://music.apple.com/us/album/afsaanay-single/6836032088",
-          "youtube": "https://www.youtube.com/watch?v=LDSEvh6GfjM",
-          "youtube_music": "",
-          "other": []
-        },
-        "spotify_track_url": "https://open.spotify.com/track/3u6XLtJvMbwfnraLQrCmhT",
-        "tracks": [
-          {
-            "title": "Afsaanay",
-            "duration": "4:22",
-            "track_number": 1,
-            "apple_track_url": "https://music.apple.com/us/album/afsaanay/6836032088?i=6836032091&uo=4"
-          }
-        ],
-        "live": true,
-        "source": "apple_music"
+        "source": "spotify_public"
       },
       {
         "id": "dil-e-veeraan",
@@ -524,17 +728,57 @@
           "youtube_music": "",
           "other": []
         },
+        "spotify_album_id": "2xWlXmsM4zzxvrx6sLmuYc",
         "spotify_track_url": "https://open.spotify.com/track/7mfVwp44ZGf2nNhhI5s9Hv",
         "tracks": [
           {
             "title": "Dil-e-Veeraa'n",
             "duration": "5:56",
             "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/7mfVwp44ZGf2nNhhI5s9Hv",
             "apple_track_url": "https://music.apple.com/us/album/dil-e-veeraan/6834487609?i=6834487611&uo=4"
           }
         ],
         "live": true,
-        "source": "apple_music"
+        "source": "spotify_public"
+      },
+      {
+        "id": "afsaanay",
+        "title": "Afsaanay",
+        "artist": "RAHL",
+        "release_type": "single",
+        "release_date": "2026-11-20",
+        "track_count": 1,
+        "duration": "4:22",
+        "genre": "Alternative",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "artwork": "/uploads/artwork/afsaanay.jpg",
+        "featured": true,
+        "visible": true,
+        "order": 4,
+        "needs_review": false,
+        "platforms": {
+          "spotify": "https://open.spotify.com/album/4rtjfkOzo1XMCJgY2CdYUw",
+          "apple_music": "https://music.apple.com/us/album/afsaanay-single/6836032088",
+          "youtube": "https://www.youtube.com/watch?v=LDSEvh6GfjM",
+          "youtube_music": "",
+          "other": []
+        },
+        "spotify_album_id": "4rtjfkOzo1XMCJgY2CdYUw",
+        "spotify_track_url": "https://open.spotify.com/track/3u6XLtJvMbwfnraLQrCmhT",
+        "tracks": [
+          {
+            "title": "Afsaanay",
+            "duration": "4:22",
+            "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/3u6XLtJvMbwfnraLQrCmhT",
+            "apple_track_url": "https://music.apple.com/us/album/afsaanay/6836032088?i=6836032091&uo=4"
+          }
+        ],
+        "live": true,
+        "source": "spotify_public"
       },
       {
         "id": "aahista-unplugged",
@@ -560,17 +804,19 @@
           "youtube_music": "",
           "other": []
         },
+        "spotify_album_id": "4ahrKEaNA82Uqgn6nylb5F",
         "spotify_track_url": "https://open.spotify.com/track/2vDP8NsBJrIvdfxbGZzl92",
         "tracks": [
           {
             "title": "Aahista (Unplugged)",
             "duration": "3:39",
             "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/2vDP8NsBJrIvdfxbGZzl92",
             "apple_track_url": "https://music.apple.com/us/album/aahista-unplugged/6832258970?i=6832258971&uo=4"
           }
         ],
         "live": true,
-        "source": "apple_music"
+        "source": "spotify_public"
       },
       {
         "id": "aahista",
@@ -602,17 +848,19 @@
             }
           ]
         },
+        "spotify_album_id": "51mXI3FrJ35pL6wKhlRGs8",
         "spotify_track_url": "https://open.spotify.com/track/1pZQhqsX0xSyet5HhhAkeG",
         "tracks": [
           {
             "title": "Aahista",
             "duration": "3:16",
             "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/1pZQhqsX0xSyet5HhhAkeG",
             "apple_track_url": "https://music.apple.com/us/album/aahista/6826611665?i=6826611666&uo=4"
           }
         ],
         "live": true,
-        "source": "apple_music"
+        "source": "spotify_public"
       }
     ],
     "videos": [
@@ -885,40 +1133,41 @@
       }
     ],
     "latest_release": {
-      "id": "bichhad-k-bhi",
-      "title": "Bichhad K Bhi",
+      "id": "aao-chalein",
+      "title": "Aao Chalein",
       "artist": "RAHL",
       "release_type": "single",
-      "release_date": "2026-12-11",
+      "release_date": "2026-12-23",
       "track_count": 1,
-      "duration": "5:31",
-      "genre": "Alternative",
+      "duration": "4:49",
+      "genre": "",
       "description": "",
       "lyrics": "",
-      "credits": "℗ 2026 SynthBeatStudio",
-      "artwork": "/uploads/artwork/bichhad-k-bhi.jpg",
+      "credits": "",
+      "artwork": "/uploads/artwork/aao-chalein.jpg",
       "featured": true,
       "visible": true,
-      "order": 1,
+      "order": 0,
       "needs_review": false,
       "platforms": {
-        "spotify": "https://open.spotify.com/album/20z7cKiGEm9EPPqQum97Rh",
-        "apple_music": "https://music.apple.com/us/album/bichhad-k-bhi-single/6841049921",
-        "youtube": "https://www.youtube.com/watch?v=eb7ngML8djk",
+        "spotify": "https://open.spotify.com/album/7augGqV3Rc8YiHEGkfOZoo",
+        "apple_music": "",
+        "youtube": "",
         "youtube_music": "",
         "other": []
       },
-      "spotify_track_url": "https://open.spotify.com/track/3tR5DY3FhW7dz8MfQKBSab",
+      "spotify_album_id": "7augGqV3Rc8YiHEGkfOZoo",
+      "spotify_track_url": "https://open.spotify.com/track/5OjXrnFNVlo41xrywmNTRk",
       "tracks": [
         {
-          "title": "Bichhad K Bhi",
-          "duration": "5:31",
+          "title": "Aao Chalein",
+          "duration": "4:49",
           "track_number": 1,
-          "apple_track_url": "https://music.apple.com/us/album/bichhad-k-bhi/6841049921?i=6841050102&uo=4"
+          "spotify_track_url": "https://open.spotify.com/track/5OjXrnFNVlo41xrywmNTRk"
         }
       ],
       "live": true,
-      "source": "apple_music"
+      "source": "spotify_public"
     }
   },
   "email_configured": false
