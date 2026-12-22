@@ -464,6 +464,18 @@ site.catalog = {
 if (visible[0]?.artwork) site.settings.og_image = visible[0].artwork;
 syncGallery(site, visible, await artistPhotos());
 writeFileSync(sitePath, JSON.stringify(site, null, 2));
+writeFileSync(
+  resolve(root, "data", "version.json"),
+  JSON.stringify(
+    {
+      published_at: site.catalog.synced_at,
+      synced_at: site.catalog.synced_at,
+      latest_release: visible[0]?.title || null,
+    },
+    null,
+    2
+  )
+);
 
 for (const file of ["index.html", "404.html", "music/index.html", "videos/index.html", "about/index.html", "gallery/index.html", "contact/index.html"]) {
   updateHtml(resolve(root, file), site);
