@@ -432,12 +432,8 @@
     "pending_review_note": "These titles were listed as starting references or appear as upcoming video titles, but were not verified as current catalogue releases with complete platform data. They are not published until confirmed in Admin."
   },
   "catalog": {
-    "synced_at": "2026-12-23T17:43:15Z",
+    "synced_at": "2026-12-23T22:59:36Z",
     "sources": {
-      "apple_music": {
-        "ok": true,
-        "count": 9
-      },
       "spotify": {
         "ok": true,
         "mode": "public_catalogue",
@@ -457,18 +453,12 @@
         "release_date": "2026-12-23",
         "track_count": 1,
         "duration": "4:49",
-        "genre": "",
-        "description": "",
-        "lyrics": "",
-        "credits": "",
         "artwork": "/uploads/artwork/aao-chalein.jpg",
         "featured": true,
         "visible": true,
-        "order": 0,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/7augGqV3Rc8YiHEGkfOZoo",
-          "apple_music": "",
+          "apple_music": "https://music.apple.com/us/album/aao-chalein-single/6849813495",
           "youtube": "",
           "youtube_music": "",
           "other": []
@@ -484,7 +474,11 @@
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "tu-hi-tu",
@@ -494,15 +488,9 @@
         "release_date": "2026-12-18",
         "track_count": 1,
         "duration": "6:22",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/tu-hi-tu.jpg",
         "featured": true,
         "visible": true,
-        "order": 0,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/4yMcxDtKUdwu5FCmIIWVuV",
           "apple_music": "https://music.apple.com/us/album/tu-hi-tu-single/6842336309",
@@ -517,12 +505,15 @@
             "title": "Tu Hi Tu",
             "duration": "6:22",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/5ltgvFNGVhLOyINCrxsrfP",
-            "apple_track_url": "https://music.apple.com/us/album/tu-hi-tu/6842336309?i=6842336310&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/5ltgvFNGVhLOyINCrxsrfP"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "sitamgar",
@@ -532,15 +523,9 @@
         "release_date": "2026-12-15",
         "track_count": 5,
         "duration": "4:22",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/sitamgar.jpg",
         "featured": true,
         "visible": true,
-        "order": 0,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/1bEyMRdEISjhy2ZZ6UsXQK",
           "apple_music": "https://music.apple.com/us/album/sitamgar-ep/6846609820",
@@ -555,40 +540,39 @@
             "title": "Kuch Toh Hai",
             "duration": "4:22",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/577Hb5iGSe2y85sJ53YnyR",
-            "apple_track_url": "https://music.apple.com/us/album/kuch-toh-hai/6846609820?i=6846609821&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/577Hb5iGSe2y85sJ53YnyR"
           },
           {
             "title": "Tera Hisaab",
             "duration": "4:56",
             "track_number": 2,
-            "spotify_track_url": "https://open.spotify.com/track/7mzgwI4UfvGdP0ASK13Cq2",
-            "apple_track_url": "https://music.apple.com/us/album/tera-hisaab/6846609820?i=6846609823&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/7mzgwI4UfvGdP0ASK13Cq2"
           },
           {
             "title": "Sitamgar",
             "duration": "5:53",
             "track_number": 3,
-            "spotify_track_url": "https://open.spotify.com/track/4VImam9xwgzCxUqQlCNfAw",
-            "apple_track_url": "https://music.apple.com/us/album/sitamgar/6846609820?i=6846609824&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/4VImam9xwgzCxUqQlCNfAw"
           },
           {
             "title": "Bekhabar",
             "duration": "4:41",
             "track_number": 4,
-            "spotify_track_url": "https://open.spotify.com/track/3Fa9Gp5fUsXPLZfmyu3BOh",
-            "apple_track_url": "https://music.apple.com/us/album/bekhabar/6846609820?i=6846609826&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/3Fa9Gp5fUsXPLZfmyu3BOh"
           },
           {
             "title": "Ajnabi",
             "duration": "5:05",
             "track_number": 5,
-            "spotify_track_url": "https://open.spotify.com/track/1iY7DzKtBiFciShqaXFeSU",
-            "apple_track_url": "https://music.apple.com/us/album/ajnabi/6846609820?i=6846609828&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/1iY7DzKtBiFciShqaXFeSU"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "bichhad-k-bhi",
@@ -598,15 +582,9 @@
         "release_date": "2026-12-11",
         "track_count": 1,
         "duration": "5:31",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/bichhad-k-bhi.jpg",
         "featured": true,
         "visible": true,
-        "order": 1,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/20z7cKiGEm9EPPqQum97Rh",
           "apple_music": "https://music.apple.com/us/album/bichhad-k-bhi-single/6841049921",
@@ -621,12 +599,15 @@
             "title": "Bichhad K Bhi",
             "duration": "5:31",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/3tR5DY3FhW7dz8MfQKBSab",
-            "apple_track_url": "https://music.apple.com/us/album/bichhad-k-bhi/6841049921?i=6841050102&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/3tR5DY3FhW7dz8MfQKBSab"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "darmiyaan",
@@ -636,15 +617,9 @@
         "release_date": "2026-12-04",
         "track_count": 1,
         "duration": "5:16",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/darmiyaan.jpg",
         "featured": true,
         "visible": true,
-        "order": 2,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/6NZD7UcICGSafpR9S564Sg",
           "apple_music": "https://music.apple.com/us/album/darmiyaan-single/6839807299",
@@ -659,12 +634,15 @@
             "title": "Darmiyaan",
             "duration": "5:16",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/3BcwyuafIIWDlLYdehtis4",
-            "apple_track_url": "https://music.apple.com/us/album/darmiyaan/6839807299?i=6839807300&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/3BcwyuafIIWDlLYdehtis4"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "o-jaanaa",
@@ -674,15 +652,9 @@
         "release_date": "2026-11-27",
         "track_count": 1,
         "duration": "5:42",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/o-jaanaa.jpg",
         "featured": true,
         "visible": true,
-        "order": 3,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/3V1Syoj1zeLm206oZ6wk9p",
           "apple_music": "https://music.apple.com/us/album/o-jaanaa-single/6836388546",
@@ -697,12 +669,15 @@
             "title": "O' Jaanaa",
             "duration": "5:42",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/5cdRVud0UyXsFcTGxHGWcq",
-            "apple_track_url": "https://music.apple.com/us/album/o-jaanaa/6836388546?i=6836388547&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/5cdRVud0UyXsFcTGxHGWcq"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "dil-e-veeraan",
@@ -712,15 +687,9 @@
         "release_date": "2026-11-20",
         "track_count": 1,
         "duration": "5:56",
-        "genre": "R&B/Soul",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/dil-e-veeraan.jpg",
         "featured": true,
         "visible": true,
-        "order": 5,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/2xWlXmsM4zzxvrx6sLmuYc",
           "apple_music": "https://music.apple.com/us/album/dil-e-veeraan-single/6834487609",
@@ -735,12 +704,15 @@
             "title": "Dil-e-Veeraa'n",
             "duration": "5:56",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/7mfVwp44ZGf2nNhhI5s9Hv",
-            "apple_track_url": "https://music.apple.com/us/album/dil-e-veeraan/6834487609?i=6834487611&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/7mfVwp44ZGf2nNhhI5s9Hv"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "R&B/Soul"
       },
       {
         "id": "afsaanay",
@@ -750,15 +722,9 @@
         "release_date": "2026-11-20",
         "track_count": 1,
         "duration": "4:22",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/afsaanay.jpg",
         "featured": true,
         "visible": true,
-        "order": 4,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/4rtjfkOzo1XMCJgY2CdYUw",
           "apple_music": "https://music.apple.com/us/album/afsaanay-single/6836032088",
@@ -773,12 +739,15 @@
             "title": "Afsaanay",
             "duration": "4:22",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/3u6XLtJvMbwfnraLQrCmhT",
-            "apple_track_url": "https://music.apple.com/us/album/afsaanay/6836032088?i=6836032091&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/3u6XLtJvMbwfnraLQrCmhT"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "aahista-unplugged",
@@ -788,15 +757,9 @@
         "release_date": "2026-11-13",
         "track_count": 1,
         "duration": "3:39",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/aahista-unplugged.jpg",
         "featured": true,
         "visible": true,
-        "order": 6,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/4ahrKEaNA82Uqgn6nylb5F",
           "apple_music": "https://music.apple.com/us/album/aahista-unplugged-single/6832258970",
@@ -811,12 +774,15 @@
             "title": "Aahista (Unplugged)",
             "duration": "3:39",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/2vDP8NsBJrIvdfxbGZzl92",
-            "apple_track_url": "https://music.apple.com/us/album/aahista-unplugged/6832258970?i=6832258971&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/2vDP8NsBJrIvdfxbGZzl92"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "aahista",
@@ -826,27 +792,15 @@
         "release_date": "2026-10-24",
         "track_count": 1,
         "duration": "3:16",
-        "genre": "Pop",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/aahista.jpg",
         "featured": true,
         "visible": true,
-        "order": 7,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/51mXI3FrJ35pL6wKhlRGs8",
           "apple_music": "https://music.apple.com/us/album/aahista-single/6826611665",
           "youtube": "https://www.youtube.com/watch?v=8JTnNBjZZTk",
           "youtube_music": "",
-          "other": [
-            {
-              "id": "amazon",
-              "label": "Amazon Music",
-              "url": "https://www.amazon.com/gp/product/B0HP6VV67Z"
-            }
-          ]
+          "other": []
         },
         "spotify_album_id": "51mXI3FrJ35pL6wKhlRGs8",
         "spotify_track_url": "https://open.spotify.com/track/1pZQhqsX0xSyet5HhhAkeG",
@@ -855,82 +809,77 @@
             "title": "Aahista",
             "duration": "3:16",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/1pZQhqsX0xSyet5HhhAkeG",
-            "apple_track_url": "https://music.apple.com/us/album/aahista/6826611665?i=6826611666&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/1pZQhqsX0xSyet5HhhAkeG"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Pop"
       }
     ],
     "videos": [
       {
-        "id": "video-tu-hi-tu",
-        "title": "Tu Hi Tu (Official Cinematic Visualizer)",
-        "youtube_url": "https://www.youtube.com/watch?v=1fxd34xsiuM",
-        "youtube_id": "1fxd34xsiuM",
-        "thumbnail": "/uploads/videos/1fxd34xsiuM.jpg",
-        "video_type": "visualizer",
-        "description": "Official cinematic visualizer premiere listed on the RAHL YouTube channel.",
-        "release_date": "2026-12-25",
+        "id": "video-9qvRKkNBJFw",
+        "title": "Tere Sang - coming soon - teaser",
+        "youtube_url": "https://www.youtube.com/watch?v=9qvRKkNBJFw",
+        "youtube_id": "9qvRKkNBJFw",
+        "thumbnail": "https://i.ytimg.com/vi/9qvRKkNBJFw/hqdefault.jpg",
+        "video_type": "official",
+        "release_date": "2026-12-23",
         "featured": true,
         "visible": true,
-        "premiere": true,
-        "source": "youtube",
-        "order": 3,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       },
       {
-        "id": "video-bichhad-ke-bhi",
-        "title": "Bichhad Ke Bhi - RAHL | Official Music Video",
+        "id": "video-eb7ngML8djk",
+        "title": "Bichhad Ke Bhi - RAHL | Official Music Video  @SynthBeatStudio  x  @rahl-music",
         "youtube_url": "https://www.youtube.com/watch?v=eb7ngML8djk",
         "youtube_id": "eb7ngML8djk",
-        "thumbnail": "/uploads/videos/eb7ngML8djk.jpg",
+        "thumbnail": "https://i.ytimg.com/vi/eb7ngML8djk/hqdefault.jpg",
         "video_type": "official",
-        "description": "Official music video premiere listed on the RAHL YouTube channel.",
         "release_date": "2026-12-18",
         "featured": true,
         "visible": true,
-        "premiere": true,
-        "source": "youtube",
-        "order": 2,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       },
       {
-        "id": "video-o-jaanaa",
-        "title": "O' JAANAA | RAHL x Ambereen Jaanaa | Official Music Video",
+        "id": "video-aFlydL5FwIQ",
+        "title": "O' JAANAA | RAHL x Ambereen Jaanaa | Prod. By  @rahl-music   x  @SynthBeatStudio   - 4K",
         "youtube_url": "https://www.youtube.com/watch?v=aFlydL5FwIQ",
         "youtube_id": "aFlydL5FwIQ",
-        "thumbnail": "/uploads/videos/aFlydL5FwIQ.jpg",
+        "thumbnail": "https://i.ytimg.com/vi/aFlydL5FwIQ/hqdefault.jpg",
         "video_type": "official",
-        "description": "Official music video premiere listed on the RAHL YouTube channel.",
-        "release_date": "2026-12-14",
+        "release_date": "2026-12-15",
         "featured": true,
         "visible": true,
-        "premiere": true,
-        "source": "youtube",
-        "order": 1,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       },
       {
-        "id": "video-darmiyaan",
-        "title": "Darmiyaan | RAHL | Official Music Video",
+        "id": "video-1fxd34xsiuM",
+        "title": "Tu Hi Tu (Official Cinematic Visualizer) -  @rahl-music   x  @SynthBeatStudio ​",
+        "youtube_url": "https://www.youtube.com/watch?v=1fxd34xsiuM",
+        "youtube_id": "1fxd34xsiuM",
+        "thumbnail": "https://i.ytimg.com/vi/1fxd34xsiuM/hqdefault.jpg",
+        "video_type": "visualizer",
+        "release_date": "2026-12-09",
+        "featured": true,
+        "visible": true,
+        "source": "youtube"
+      },
+      {
+        "id": "video-OHPS4KGzAyI",
+        "title": "Darmiyaan | RAHL | Official Music Video | Prod. By ‪@rahl-music  x ‪@SynthBeatStudio",
         "youtube_url": "https://www.youtube.com/watch?v=OHPS4KGzAyI",
         "youtube_id": "OHPS4KGzAyI",
-        "thumbnail": "/uploads/videos/OHPS4KGzAyI.jpg",
+        "thumbnail": "https://i.ytimg.com/vi/OHPS4KGzAyI/hqdefault.jpg",
         "video_type": "official",
-        "description": "Official music video from the RAHL YouTube channel.",
         "release_date": "2026-12-04",
         "featured": true,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 4,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       },
       {
         "id": "video-bjWi16ZJues",
@@ -939,13 +888,10 @@
         "youtube_id": "bjWi16ZJues",
         "thumbnail": "https://i.ytimg.com/vi/bjWi16ZJues/hqdefault.jpg",
         "video_type": "official",
-        "description": "BICHHAD KE BHI — RAHL | Official Teaser\n\nKuch rishte khatam nahi hote...\nBas unka zikr karna chhor dete hain.\nAur kuch log... Door hokar bhi dil se nahi jaate.\n\nBICHHAD KE BHI — COMING SOON\nTeaser Out Now. Full Song Dropping Soon.\n\nComment \"💔\" if you're waiting.\n\n🎧 Listen on Spotify:\nhttps://open.spotify.com/artist/0tfIWxavvXcfUdGi7R3Tsf\n\n▶️ YouTube: @rahl-music\n\n👍 Like | 💬 Comment | 🔁 Share | 🔔 Subscribe\n\n✨ Credits:\nArtist / Singer: RAHL\nProd. By: RAHL x SynthBeatStudio\nMusic / Production: Synt",
         "release_date": "2026-12-02",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 5
+        "source": "youtube"
       },
       {
         "id": "video-tca5P0gtR4Q",
@@ -954,13 +900,10 @@
         "youtube_id": "tca5P0gtR4Q",
         "thumbnail": "https://i.ytimg.com/vi/tca5P0gtR4Q/hqdefault.jpg",
         "video_type": "official",
-        "description": "",
         "release_date": "2026-11-30",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 6
+        "source": "youtube"
       },
       {
         "id": "video-XQI09BmHSaQ",
@@ -969,13 +912,10 @@
         "youtube_id": "XQI09BmHSaQ",
         "thumbnail": "https://i.ytimg.com/vi/XQI09BmHSaQ/hqdefault.jpg",
         "video_type": "official",
-        "description": "DARMIYAAN — TEASER OUT NOW ✨ Releasing this Friday full Video and song on spotify and other music platforms\n\nTu bhi kahin, main bhi kahin...\n\nNa tu mera hua, na main tera raha.\nPhir bhi dil mein koi rishta raha.\n\n🎬 DARMIYAAN | Teaser\n🎤 RAHL\n\n#Darmiyaan #Teaser #RAHL #DarmiyaanTeaser #NewSong #ComingSoon",
         "release_date": "2026-11-29",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 7
+        "source": "youtube"
       },
       {
         "id": "video-3O8B74LkFb8",
@@ -984,13 +924,10 @@
         "youtube_id": "3O8B74LkFb8",
         "thumbnail": "https://i.ytimg.com/vi/3O8B74LkFb8/hqdefault.jpg",
         "video_type": "official",
-        "description": "DARMIYAAN — TEASER OUT NOW ✨ Releasing this Friday full Video and song on spotify and other music platforms\n\nTu bhi kahin, main bhi kahin...\n\nNa tu mera hua, na main tera raha.\nPhir bhi dil mein koi rishta raha.\n\n🎬 DARMIYAAN | Teaser\n🎤 RAHL\n\n#Darmiyaan #Teaser #RAHL #DarmiyaanTeaser #NewSong #ComingSoon",
         "release_date": "2026-11-29",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 8
+        "source": "youtube"
       },
       {
         "id": "video-OcN2JVyL-8Q",
@@ -999,13 +936,10 @@
         "youtube_id": "OcN2JVyL-8Q",
         "thumbnail": "https://i.ytimg.com/vi/OcN2JVyL-8Q/hqdefault.jpg",
         "video_type": "official",
-        "description": "",
         "release_date": "2026-11-21",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 9
+        "source": "youtube"
       },
       {
         "id": "video-6wHw_7dI-zo",
@@ -1014,13 +948,10 @@
         "youtube_id": "6wHw_7dI-zo",
         "thumbnail": "https://i.ytimg.com/vi/6wHw_7dI-zo/hqdefault.jpg",
         "video_type": "official",
-        "description": "",
         "release_date": "2026-11-21",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 10
+        "source": "youtube"
       },
       {
         "id": "video-oVYz2-8gxKg",
@@ -1029,13 +960,10 @@
         "youtube_id": "oVYz2-8gxKg",
         "thumbnail": "https://i.ytimg.com/vi/oVYz2-8gxKg/hqdefault.jpg",
         "video_type": "official",
-        "description": "",
         "release_date": "2026-11-21",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 11
+        "source": "youtube"
       },
       {
         "id": "video-t5d8uISbC8E",
@@ -1044,30 +972,22 @@
         "youtube_id": "t5d8uISbC8E",
         "thumbnail": "https://i.ytimg.com/vi/t5d8uISbC8E/hqdefault.jpg",
         "video_type": "official",
-        "description": "",
         "release_date": "2026-11-21",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 12
+        "source": "youtube"
       },
       {
-        "id": "video-afsaanay",
-        "title": "Afsaanay - RAHL (Official Visualizer) | Unspoken Feelings",
+        "id": "video-LDSEvh6GfjM",
+        "title": "Afsaanay - RAHL (Official Visualizer) | Unspoken Feelings - @rahl-music",
         "youtube_url": "https://www.youtube.com/watch?v=LDSEvh6GfjM",
         "youtube_id": "LDSEvh6GfjM",
-        "thumbnail": "/uploads/videos/LDSEvh6GfjM.jpg",
+        "thumbnail": "https://i.ytimg.com/vi/LDSEvh6GfjM/hqdefault.jpg",
         "video_type": "visualizer",
-        "description": "Official visualizer from the RAHL YouTube channel.",
         "release_date": "2026-11-20",
-        "featured": true,
+        "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 5,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       },
       {
         "id": "video-3N8zNEbuOaA",
@@ -1076,60 +996,10 @@
         "youtube_id": "3N8zNEbuOaA",
         "thumbnail": "https://i.ytimg.com/vi/3N8zNEbuOaA/hqdefault.jpg",
         "video_type": "official",
-        "description": "DIL-E-VEERAAN (دلِ ویراں) - RAHL\n\nKuch ghar khaali nahi hote, veeraan ho jaate hain.\nEk khaali ghar, ek tooti hui khamoshi, aur woh yaadein jo kabhi khatam nahi hoti.\n\nDIL-E-VEERAAN is about the silence after love leaves - the empty rooms, the old photos, the guitar that still remembers her.\n\n🎧 Listen Full Song On Spotify:\nhttps://open.spotify.com/track/7mfVwp44ZGf2nNhhI5s9Hv?si=879e265373e341a6 \n\n👍 Like | 💬 Comment | 🔁 Share | 🔔 Subscribe\n\n✨ Credits:\nArtist / Singer: RAHL\nProd. By: RAHL x Synth",
         "release_date": "2026-11-19",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 14
-      },
-      {
-        "id": "video-qX6MdVOyC-s",
-        "title": "RAHL - AFSAANAY | TEASER | Out This Friday",
-        "youtube_url": "https://www.youtube.com/watch?v=qX6MdVOyC-s",
-        "youtube_id": "qX6MdVOyC-s",
-        "thumbnail": "https://i.ytimg.com/vi/qX6MdVOyC-s/hqdefault.jpg",
-        "video_type": "official",
-        "description": "AFSAANAY - Ek aisi love story jo yaadon mein reh gayi. 💔\n\nPyaar tha, waade the, memories thi... aur phir breakup ho gaya. Lekin woh ladki aaj bhi mystery hai - chehra nahi, sirf ek jhalak, ek yaad.\n\n🎙️ Artist: RAHL\n🎼 Production: SynthBeatStudio x RAHL\n🎬 Story: Love Now, Memories Forever, Breakup\n📅 Releasing This Friday - 20 November 2026\n\nAgar tumne bhi kisi ko chaha aur kho diya, to ye song tumhare liye hai. Comment mein batao - tumhari Afsaanay kya hai?\n\n🔔 Subscribe karo - RAHL\n❤️ Like | 💬 Com",
-        "release_date": "2026-11-18",
-        "featured": false,
-        "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 15
-      },
-      {
-        "id": "video-aahista-visualizer",
-        "title": "RAHL - Aahista (آہستہ) - (Official Visualizer)",
-        "youtube_url": "https://www.youtube.com/watch?v=oiV5ShRyZNM",
-        "youtube_id": "oiV5ShRyZNM",
-        "thumbnail": "/uploads/videos/oiV5ShRyZNM.jpg",
-        "video_type": "visualizer",
-        "description": "Official visualizer from the RAHL YouTube channel.",
-        "release_date": "2026-11-06",
-        "featured": false,
-        "visible": true,
-        "order": 6,
-        "premiere": false,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
-      },
-      {
-        "id": "video-aahista",
-        "title": "RAHL - AAHISTA (آہستہ)",
-        "youtube_url": "https://www.youtube.com/watch?v=8JTnNBjZZTk",
-        "youtube_id": "8JTnNBjZZTk",
-        "thumbnail": "/uploads/videos/8JTnNBjZZTk.jpg",
-        "video_type": "official",
-        "description": "Official video from the RAHL YouTube channel.",
-        "release_date": "2026-10-24",
-        "featured": false,
-        "visible": true,
-        "order": 7,
-        "premiere": false,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       }
     ],
     "latest_release": {
@@ -1140,18 +1010,12 @@
       "release_date": "2026-12-23",
       "track_count": 1,
       "duration": "4:49",
-      "genre": "",
-      "description": "",
-      "lyrics": "",
-      "credits": "",
       "artwork": "/uploads/artwork/aao-chalein.jpg",
       "featured": true,
       "visible": true,
-      "order": 0,
-      "needs_review": false,
       "platforms": {
         "spotify": "https://open.spotify.com/album/7augGqV3Rc8YiHEGkfOZoo",
-        "apple_music": "",
+        "apple_music": "https://music.apple.com/us/album/aao-chalein-single/6849813495",
         "youtube": "",
         "youtube_music": "",
         "other": []
@@ -1167,7 +1031,11 @@
         }
       ],
       "live": true,
-      "source": "spotify_public"
+      "source": "spotify_public",
+      "description": "",
+      "lyrics": "",
+      "credits": "℗ 2026 SynthBeatStudio",
+      "genre": "Alternative"
     }
   },
   "email_configured": false
