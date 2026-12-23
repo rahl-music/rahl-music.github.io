@@ -432,12 +432,8 @@
     "pending_review_note": "These titles were listed as starting references or appear as upcoming video titles, but were not verified as current catalogue releases with complete platform data. They are not published until confirmed in Admin."
   },
   "catalog": {
-    "synced_at": "2026-12-22T20:39:02Z",
+    "synced_at": "2026-12-23T06:04:37Z",
     "sources": {
-      "apple_music": {
-        "ok": true,
-        "count": 9
-      },
       "spotify": {
         "ok": true,
         "mode": "public_catalogue",
@@ -445,7 +441,7 @@
       },
       "youtube": {
         "ok": true,
-        "count": 15
+        "count": 17
       }
     },
     "releases": [
@@ -457,18 +453,12 @@
         "release_date": "2026-12-23",
         "track_count": 1,
         "duration": "4:49",
-        "genre": "",
-        "description": "",
-        "lyrics": "",
-        "credits": "",
         "artwork": "/uploads/artwork/aao-chalein.jpg",
         "featured": true,
         "visible": true,
-        "order": 0,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/7augGqV3Rc8YiHEGkfOZoo",
-          "apple_music": "",
+          "apple_music": "https://music.apple.com/us/album/aao-chalein-single/6849813495",
           "youtube": "",
           "youtube_music": "",
           "other": []
@@ -484,7 +474,11 @@
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "tu-hi-tu",
@@ -494,15 +488,9 @@
         "release_date": "2026-12-18",
         "track_count": 1,
         "duration": "6:22",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/tu-hi-tu.jpg",
         "featured": true,
         "visible": true,
-        "order": 0,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/4yMcxDtKUdwu5FCmIIWVuV",
           "apple_music": "https://music.apple.com/us/album/tu-hi-tu-single/6842336309",
@@ -517,12 +505,15 @@
             "title": "Tu Hi Tu",
             "duration": "6:22",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/5ltgvFNGVhLOyINCrxsrfP",
-            "apple_track_url": "https://music.apple.com/us/album/tu-hi-tu/6842336309?i=6842336310&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/5ltgvFNGVhLOyINCrxsrfP"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "sitamgar",
@@ -532,15 +523,9 @@
         "release_date": "2026-12-15",
         "track_count": 5,
         "duration": "4:22",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/sitamgar.jpg",
         "featured": true,
         "visible": true,
-        "order": 0,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/1bEyMRdEISjhy2ZZ6UsXQK",
           "apple_music": "https://music.apple.com/us/album/sitamgar-ep/6846609820",
@@ -555,40 +540,39 @@
             "title": "Kuch Toh Hai",
             "duration": "4:22",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/577Hb5iGSe2y85sJ53YnyR",
-            "apple_track_url": "https://music.apple.com/us/album/kuch-toh-hai/6846609820?i=6846609821&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/577Hb5iGSe2y85sJ53YnyR"
           },
           {
             "title": "Tera Hisaab",
             "duration": "4:56",
             "track_number": 2,
-            "spotify_track_url": "https://open.spotify.com/track/7mzgwI4UfvGdP0ASK13Cq2",
-            "apple_track_url": "https://music.apple.com/us/album/tera-hisaab/6846609820?i=6846609823&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/7mzgwI4UfvGdP0ASK13Cq2"
           },
           {
             "title": "Sitamgar",
             "duration": "5:53",
             "track_number": 3,
-            "spotify_track_url": "https://open.spotify.com/track/4VImam9xwgzCxUqQlCNfAw",
-            "apple_track_url": "https://music.apple.com/us/album/sitamgar/6846609820?i=6846609824&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/4VImam9xwgzCxUqQlCNfAw"
           },
           {
             "title": "Bekhabar",
             "duration": "4:41",
             "track_number": 4,
-            "spotify_track_url": "https://open.spotify.com/track/3Fa9Gp5fUsXPLZfmyu3BOh",
-            "apple_track_url": "https://music.apple.com/us/album/bekhabar/6846609820?i=6846609826&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/3Fa9Gp5fUsXPLZfmyu3BOh"
           },
           {
             "title": "Ajnabi",
             "duration": "5:05",
             "track_number": 5,
-            "spotify_track_url": "https://open.spotify.com/track/1iY7DzKtBiFciShqaXFeSU",
-            "apple_track_url": "https://music.apple.com/us/album/ajnabi/6846609820?i=6846609828&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/1iY7DzKtBiFciShqaXFeSU"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "bichhad-k-bhi",
@@ -598,15 +582,9 @@
         "release_date": "2026-12-11",
         "track_count": 1,
         "duration": "5:31",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/bichhad-k-bhi.jpg",
         "featured": true,
         "visible": true,
-        "order": 1,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/20z7cKiGEm9EPPqQum97Rh",
           "apple_music": "https://music.apple.com/us/album/bichhad-k-bhi-single/6841049921",
@@ -621,12 +599,15 @@
             "title": "Bichhad K Bhi",
             "duration": "5:31",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/3tR5DY3FhW7dz8MfQKBSab",
-            "apple_track_url": "https://music.apple.com/us/album/bichhad-k-bhi/6841049921?i=6841050102&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/3tR5DY3FhW7dz8MfQKBSab"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "darmiyaan",
@@ -636,15 +617,9 @@
         "release_date": "2026-12-04",
         "track_count": 1,
         "duration": "5:16",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/darmiyaan.jpg",
         "featured": true,
         "visible": true,
-        "order": 2,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/6NZD7UcICGSafpR9S564Sg",
           "apple_music": "https://music.apple.com/us/album/darmiyaan-single/6839807299",
@@ -659,12 +634,15 @@
             "title": "Darmiyaan",
             "duration": "5:16",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/3BcwyuafIIWDlLYdehtis4",
-            "apple_track_url": "https://music.apple.com/us/album/darmiyaan/6839807299?i=6839807300&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/3BcwyuafIIWDlLYdehtis4"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "o-jaanaa",
@@ -674,15 +652,9 @@
         "release_date": "2026-11-27",
         "track_count": 1,
         "duration": "5:42",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/o-jaanaa.jpg",
         "featured": true,
         "visible": true,
-        "order": 3,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/3V1Syoj1zeLm206oZ6wk9p",
           "apple_music": "https://music.apple.com/us/album/o-jaanaa-single/6836388546",
@@ -697,12 +669,15 @@
             "title": "O' Jaanaa",
             "duration": "5:42",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/5cdRVud0UyXsFcTGxHGWcq",
-            "apple_track_url": "https://music.apple.com/us/album/o-jaanaa/6836388546?i=6836388547&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/5cdRVud0UyXsFcTGxHGWcq"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "dil-e-veeraan",
@@ -712,15 +687,9 @@
         "release_date": "2026-11-20",
         "track_count": 1,
         "duration": "5:56",
-        "genre": "R&B/Soul",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/dil-e-veeraan.jpg",
         "featured": true,
         "visible": true,
-        "order": 5,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/2xWlXmsM4zzxvrx6sLmuYc",
           "apple_music": "https://music.apple.com/us/album/dil-e-veeraan-single/6834487609",
@@ -735,12 +704,15 @@
             "title": "Dil-e-Veeraa'n",
             "duration": "5:56",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/7mfVwp44ZGf2nNhhI5s9Hv",
-            "apple_track_url": "https://music.apple.com/us/album/dil-e-veeraan/6834487609?i=6834487611&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/7mfVwp44ZGf2nNhhI5s9Hv"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "R&B/Soul"
       },
       {
         "id": "afsaanay",
@@ -750,15 +722,9 @@
         "release_date": "2026-11-20",
         "track_count": 1,
         "duration": "4:22",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/afsaanay.jpg",
         "featured": true,
         "visible": true,
-        "order": 4,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/4rtjfkOzo1XMCJgY2CdYUw",
           "apple_music": "https://music.apple.com/us/album/afsaanay-single/6836032088",
@@ -773,12 +739,15 @@
             "title": "Afsaanay",
             "duration": "4:22",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/3u6XLtJvMbwfnraLQrCmhT",
-            "apple_track_url": "https://music.apple.com/us/album/afsaanay/6836032088?i=6836032091&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/3u6XLtJvMbwfnraLQrCmhT"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "aahista-unplugged",
@@ -788,15 +757,9 @@
         "release_date": "2026-11-13",
         "track_count": 1,
         "duration": "3:39",
-        "genre": "Alternative",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/aahista-unplugged.jpg",
         "featured": true,
         "visible": true,
-        "order": 6,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/4ahrKEaNA82Uqgn6nylb5F",
           "apple_music": "https://music.apple.com/us/album/aahista-unplugged-single/6832258970",
@@ -811,12 +774,15 @@
             "title": "Aahista (Unplugged)",
             "duration": "3:39",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/2vDP8NsBJrIvdfxbGZzl92",
-            "apple_track_url": "https://music.apple.com/us/album/aahista-unplugged/6832258970?i=6832258971&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/2vDP8NsBJrIvdfxbGZzl92"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Alternative"
       },
       {
         "id": "aahista",
@@ -826,27 +792,15 @@
         "release_date": "2026-10-24",
         "track_count": 1,
         "duration": "3:16",
-        "genre": "Pop",
-        "description": "",
-        "lyrics": "",
-        "credits": "℗ 2026 SynthBeatStudio",
         "artwork": "/uploads/artwork/aahista.jpg",
         "featured": true,
         "visible": true,
-        "order": 7,
-        "needs_review": false,
         "platforms": {
           "spotify": "https://open.spotify.com/album/51mXI3FrJ35pL6wKhlRGs8",
           "apple_music": "https://music.apple.com/us/album/aahista-single/6826611665",
           "youtube": "https://www.youtube.com/watch?v=8JTnNBjZZTk",
           "youtube_music": "",
-          "other": [
-            {
-              "id": "amazon",
-              "label": "Amazon Music",
-              "url": "https://www.amazon.com/gp/product/B0HP6VV67Z"
-            }
-          ]
+          "other": []
         },
         "spotify_album_id": "51mXI3FrJ35pL6wKhlRGs8",
         "spotify_track_url": "https://open.spotify.com/track/1pZQhqsX0xSyet5HhhAkeG",
@@ -855,12 +809,15 @@
             "title": "Aahista",
             "duration": "3:16",
             "track_number": 1,
-            "spotify_track_url": "https://open.spotify.com/track/1pZQhqsX0xSyet5HhhAkeG",
-            "apple_track_url": "https://music.apple.com/us/album/aahista/6826611665?i=6826611666&uo=4"
+            "spotify_track_url": "https://open.spotify.com/track/1pZQhqsX0xSyet5HhhAkeG"
           }
         ],
         "live": true,
-        "source": "spotify_public"
+        "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
+        "genre": "Pop"
       }
     ],
     "videos": [
@@ -1140,18 +1097,12 @@
       "release_date": "2026-12-23",
       "track_count": 1,
       "duration": "4:49",
-      "genre": "",
-      "description": "",
-      "lyrics": "",
-      "credits": "",
       "artwork": "/uploads/artwork/aao-chalein.jpg",
       "featured": true,
       "visible": true,
-      "order": 0,
-      "needs_review": false,
       "platforms": {
         "spotify": "https://open.spotify.com/album/7augGqV3Rc8YiHEGkfOZoo",
-        "apple_music": "",
+        "apple_music": "https://music.apple.com/us/album/aao-chalein-single/6849813495",
         "youtube": "",
         "youtube_music": "",
         "other": []
@@ -1167,7 +1118,11 @@
         }
       ],
       "live": true,
-      "source": "spotify_public"
+      "source": "spotify_public",
+      "description": "",
+      "lyrics": "",
+      "credits": "℗ 2026 SynthBeatStudio",
+      "genre": "Alternative"
     }
   },
   "email_configured": false
