@@ -432,7 +432,7 @@
     "pending_review_note": "These titles were listed as starting references or appear as upcoming video titles, but were not verified as current catalogue releases with complete platform data. They are not published until confirmed in Admin."
   },
   "catalog": {
-    "synced_at": "2026-12-23T06:04:37Z",
+    "synced_at": "2026-12-23T13:52:37Z",
     "sources": {
       "spotify": {
         "ok": true,
@@ -441,7 +441,7 @@
       },
       "youtube": {
         "ok": true,
-        "count": 17
+        "count": 15
       }
     },
     "releases": [
@@ -822,72 +822,52 @@
     ],
     "videos": [
       {
-        "id": "video-tu-hi-tu",
-        "title": "Tu Hi Tu (Official Cinematic Visualizer)",
-        "youtube_url": "https://www.youtube.com/watch?v=1fxd34xsiuM",
-        "youtube_id": "1fxd34xsiuM",
-        "thumbnail": "/uploads/videos/1fxd34xsiuM.jpg",
-        "video_type": "visualizer",
-        "description": "Official cinematic visualizer premiere listed on the RAHL YouTube channel.",
-        "release_date": "2026-12-25",
-        "featured": true,
-        "visible": true,
-        "premiere": true,
-        "source": "youtube",
-        "order": 3,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
-      },
-      {
-        "id": "video-bichhad-ke-bhi",
-        "title": "Bichhad Ke Bhi - RAHL | Official Music Video",
+        "id": "video-eb7ngML8djk",
+        "title": "Bichhad Ke Bhi - RAHL | Official Music Video  @SynthBeatStudio  x  @rahl-music",
         "youtube_url": "https://www.youtube.com/watch?v=eb7ngML8djk",
         "youtube_id": "eb7ngML8djk",
-        "thumbnail": "/uploads/videos/eb7ngML8djk.jpg",
+        "thumbnail": "https://i.ytimg.com/vi/eb7ngML8djk/hqdefault.jpg",
         "video_type": "official",
-        "description": "Official music video premiere listed on the RAHL YouTube channel.",
         "release_date": "2026-12-18",
         "featured": true,
         "visible": true,
-        "premiere": true,
-        "source": "youtube",
-        "order": 2,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       },
       {
-        "id": "video-o-jaanaa",
-        "title": "O' JAANAA | RAHL x Ambereen Jaanaa | Official Music Video",
+        "id": "video-aFlydL5FwIQ",
+        "title": "O' JAANAA | RAHL x Ambereen Jaanaa | Prod. By  @rahl-music   x  @SynthBeatStudio   - 4K",
         "youtube_url": "https://www.youtube.com/watch?v=aFlydL5FwIQ",
         "youtube_id": "aFlydL5FwIQ",
-        "thumbnail": "/uploads/videos/aFlydL5FwIQ.jpg",
+        "thumbnail": "https://i.ytimg.com/vi/aFlydL5FwIQ/hqdefault.jpg",
         "video_type": "official",
-        "description": "Official music video premiere listed on the RAHL YouTube channel.",
-        "release_date": "2026-12-14",
+        "release_date": "2026-12-15",
         "featured": true,
         "visible": true,
-        "premiere": true,
-        "source": "youtube",
-        "order": 1,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       },
       {
-        "id": "video-darmiyaan",
-        "title": "Darmiyaan | RAHL | Official Music Video",
+        "id": "video-1fxd34xsiuM",
+        "title": "Tu Hi Tu (Official Cinematic Visualizer) -  @rahl-music   x  @SynthBeatStudio ​",
+        "youtube_url": "https://www.youtube.com/watch?v=1fxd34xsiuM",
+        "youtube_id": "1fxd34xsiuM",
+        "thumbnail": "https://i.ytimg.com/vi/1fxd34xsiuM/hqdefault.jpg",
+        "video_type": "visualizer",
+        "release_date": "2026-12-09",
+        "featured": true,
+        "visible": true,
+        "source": "youtube"
+      },
+      {
+        "id": "video-OHPS4KGzAyI",
+        "title": "Darmiyaan | RAHL | Official Music Video | Prod. By ‪@rahl-music  x ‪@SynthBeatStudio",
         "youtube_url": "https://www.youtube.com/watch?v=OHPS4KGzAyI",
         "youtube_id": "OHPS4KGzAyI",
-        "thumbnail": "/uploads/videos/OHPS4KGzAyI.jpg",
+        "thumbnail": "https://i.ytimg.com/vi/OHPS4KGzAyI/hqdefault.jpg",
         "video_type": "official",
-        "description": "Official music video from the RAHL YouTube channel.",
         "release_date": "2026-12-04",
         "featured": true,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 4,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       },
       {
         "id": "video-bjWi16ZJues",
@@ -896,13 +876,10 @@
         "youtube_id": "bjWi16ZJues",
         "thumbnail": "https://i.ytimg.com/vi/bjWi16ZJues/hqdefault.jpg",
         "video_type": "official",
-        "description": "BICHHAD KE BHI — RAHL | Official Teaser\n\nKuch rishte khatam nahi hote...\nBas unka zikr karna chhor dete hain.\nAur kuch log... Door hokar bhi dil se nahi jaate.\n\nBICHHAD KE BHI — COMING SOON\nTeaser Out Now. Full Song Dropping Soon.\n\nComment \"💔\" if you're waiting.\n\n🎧 Listen on Spotify:\nhttps://open.spotify.com/artist/0tfIWxavvXcfUdGi7R3Tsf\n\n▶️ YouTube: @rahl-music\n\n👍 Like | 💬 Comment | 🔁 Share | 🔔 Subscribe\n\n✨ Credits:\nArtist / Singer: RAHL\nProd. By: RAHL x SynthBeatStudio\nMusic / Production: Synt",
         "release_date": "2026-12-02",
-        "featured": false,
+        "featured": true,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 5
+        "source": "youtube"
       },
       {
         "id": "video-tca5P0gtR4Q",
@@ -911,13 +888,10 @@
         "youtube_id": "tca5P0gtR4Q",
         "thumbnail": "https://i.ytimg.com/vi/tca5P0gtR4Q/hqdefault.jpg",
         "video_type": "official",
-        "description": "",
         "release_date": "2026-11-30",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 6
+        "source": "youtube"
       },
       {
         "id": "video-XQI09BmHSaQ",
@@ -926,13 +900,10 @@
         "youtube_id": "XQI09BmHSaQ",
         "thumbnail": "https://i.ytimg.com/vi/XQI09BmHSaQ/hqdefault.jpg",
         "video_type": "official",
-        "description": "DARMIYAAN — TEASER OUT NOW ✨ Releasing this Friday full Video and song on spotify and other music platforms\n\nTu bhi kahin, main bhi kahin...\n\nNa tu mera hua, na main tera raha.\nPhir bhi dil mein koi rishta raha.\n\n🎬 DARMIYAAN | Teaser\n🎤 RAHL\n\n#Darmiyaan #Teaser #RAHL #DarmiyaanTeaser #NewSong #ComingSoon",
         "release_date": "2026-11-29",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 7
+        "source": "youtube"
       },
       {
         "id": "video-3O8B74LkFb8",
@@ -941,13 +912,10 @@
         "youtube_id": "3O8B74LkFb8",
         "thumbnail": "https://i.ytimg.com/vi/3O8B74LkFb8/hqdefault.jpg",
         "video_type": "official",
-        "description": "DARMIYAAN — TEASER OUT NOW ✨ Releasing this Friday full Video and song on spotify and other music platforms\n\nTu bhi kahin, main bhi kahin...\n\nNa tu mera hua, na main tera raha.\nPhir bhi dil mein koi rishta raha.\n\n🎬 DARMIYAAN | Teaser\n🎤 RAHL\n\n#Darmiyaan #Teaser #RAHL #DarmiyaanTeaser #NewSong #ComingSoon",
         "release_date": "2026-11-29",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 8
+        "source": "youtube"
       },
       {
         "id": "video-OcN2JVyL-8Q",
@@ -956,13 +924,10 @@
         "youtube_id": "OcN2JVyL-8Q",
         "thumbnail": "https://i.ytimg.com/vi/OcN2JVyL-8Q/hqdefault.jpg",
         "video_type": "official",
-        "description": "",
         "release_date": "2026-11-21",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 9
+        "source": "youtube"
       },
       {
         "id": "video-6wHw_7dI-zo",
@@ -971,13 +936,10 @@
         "youtube_id": "6wHw_7dI-zo",
         "thumbnail": "https://i.ytimg.com/vi/6wHw_7dI-zo/hqdefault.jpg",
         "video_type": "official",
-        "description": "",
         "release_date": "2026-11-21",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 10
+        "source": "youtube"
       },
       {
         "id": "video-oVYz2-8gxKg",
@@ -986,13 +948,10 @@
         "youtube_id": "oVYz2-8gxKg",
         "thumbnail": "https://i.ytimg.com/vi/oVYz2-8gxKg/hqdefault.jpg",
         "video_type": "official",
-        "description": "",
         "release_date": "2026-11-21",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 11
+        "source": "youtube"
       },
       {
         "id": "video-t5d8uISbC8E",
@@ -1001,30 +960,22 @@
         "youtube_id": "t5d8uISbC8E",
         "thumbnail": "https://i.ytimg.com/vi/t5d8uISbC8E/hqdefault.jpg",
         "video_type": "official",
-        "description": "",
         "release_date": "2026-11-21",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 12
+        "source": "youtube"
       },
       {
-        "id": "video-afsaanay",
-        "title": "Afsaanay - RAHL (Official Visualizer) | Unspoken Feelings",
+        "id": "video-LDSEvh6GfjM",
+        "title": "Afsaanay - RAHL (Official Visualizer) | Unspoken Feelings - @rahl-music",
         "youtube_url": "https://www.youtube.com/watch?v=LDSEvh6GfjM",
         "youtube_id": "LDSEvh6GfjM",
-        "thumbnail": "/uploads/videos/LDSEvh6GfjM.jpg",
+        "thumbnail": "https://i.ytimg.com/vi/LDSEvh6GfjM/hqdefault.jpg",
         "video_type": "visualizer",
-        "description": "Official visualizer from the RAHL YouTube channel.",
         "release_date": "2026-11-20",
-        "featured": true,
+        "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 5,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       },
       {
         "id": "video-3N8zNEbuOaA",
@@ -1033,13 +984,10 @@
         "youtube_id": "3N8zNEbuOaA",
         "thumbnail": "https://i.ytimg.com/vi/3N8zNEbuOaA/hqdefault.jpg",
         "video_type": "official",
-        "description": "DIL-E-VEERAAN (دلِ ویراں) - RAHL\n\nKuch ghar khaali nahi hote, veeraan ho jaate hain.\nEk khaali ghar, ek tooti hui khamoshi, aur woh yaadein jo kabhi khatam nahi hoti.\n\nDIL-E-VEERAAN is about the silence after love leaves - the empty rooms, the old photos, the guitar that still remembers her.\n\n🎧 Listen Full Song On Spotify:\nhttps://open.spotify.com/track/7mfVwp44ZGf2nNhhI5s9Hv?si=879e265373e341a6 \n\n👍 Like | 💬 Comment | 🔁 Share | 🔔 Subscribe\n\n✨ Credits:\nArtist / Singer: RAHL\nProd. By: RAHL x Synth",
         "release_date": "2026-11-19",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 14
+        "source": "youtube"
       },
       {
         "id": "video-qX6MdVOyC-s",
@@ -1048,45 +996,10 @@
         "youtube_id": "qX6MdVOyC-s",
         "thumbnail": "https://i.ytimg.com/vi/qX6MdVOyC-s/hqdefault.jpg",
         "video_type": "official",
-        "description": "AFSAANAY - Ek aisi love story jo yaadon mein reh gayi. 💔\n\nPyaar tha, waade the, memories thi... aur phir breakup ho gaya. Lekin woh ladki aaj bhi mystery hai - chehra nahi, sirf ek jhalak, ek yaad.\n\n🎙️ Artist: RAHL\n🎼 Production: SynthBeatStudio x RAHL\n🎬 Story: Love Now, Memories Forever, Breakup\n📅 Releasing This Friday - 20 November 2026\n\nAgar tumne bhi kisi ko chaha aur kho diya, to ye song tumhare liye hai. Comment mein batao - tumhari Afsaanay kya hai?\n\n🔔 Subscribe karo - RAHL\n❤️ Like | 💬 Com",
         "release_date": "2026-11-18",
         "featured": false,
         "visible": true,
-        "premiere": false,
-        "source": "youtube",
-        "order": 15
-      },
-      {
-        "id": "video-aahista-visualizer",
-        "title": "RAHL - Aahista (آہستہ) - (Official Visualizer)",
-        "youtube_url": "https://www.youtube.com/watch?v=oiV5ShRyZNM",
-        "youtube_id": "oiV5ShRyZNM",
-        "thumbnail": "/uploads/videos/oiV5ShRyZNM.jpg",
-        "video_type": "visualizer",
-        "description": "Official visualizer from the RAHL YouTube channel.",
-        "release_date": "2026-11-06",
-        "featured": false,
-        "visible": true,
-        "order": 6,
-        "premiere": false,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
-      },
-      {
-        "id": "video-aahista",
-        "title": "RAHL - AAHISTA (آہستہ)",
-        "youtube_url": "https://www.youtube.com/watch?v=8JTnNBjZZTk",
-        "youtube_id": "8JTnNBjZZTk",
-        "thumbnail": "/uploads/videos/8JTnNBjZZTk.jpg",
-        "video_type": "official",
-        "description": "Official video from the RAHL YouTube channel.",
-        "release_date": "2026-10-24",
-        "featured": false,
-        "visible": true,
-        "order": 7,
-        "premiere": false,
-        "created_at": "2026-12-13T00:00:00Z",
-        "updated_at": "2026-12-13T00:00:00Z"
+        "source": "youtube"
       }
     ],
     "latest_release": {
