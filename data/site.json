@@ -432,7 +432,7 @@
     "pending_review_note": "These titles were listed as starting references or appear as upcoming video titles, but were not verified as current catalogue releases with complete platform data. They are not published until confirmed in Admin."
   },
   "catalog": {
-    "synced_at": "2026-12-25T13:51:41Z",
+    "synced_at": "2026-12-25T22:58:33Z",
     "sources": {
       "spotify": {
         "ok": true,
@@ -822,6 +822,18 @@
     ],
     "videos": [
       {
+        "id": "video-1fxd34xsiuM",
+        "title": "Tu Hi Tu (Official Cinematic Visualizer) -  @rahl-music   x  @SynthBeatStudio ​",
+        "youtube_url": "https://www.youtube.com/watch?v=1fxd34xsiuM",
+        "youtube_id": "1fxd34xsiuM",
+        "thumbnail": "https://i.ytimg.com/vi/1fxd34xsiuM/hqdefault.jpg",
+        "video_type": "visualizer",
+        "release_date": "2026-12-25",
+        "featured": true,
+        "visible": true,
+        "source": "youtube"
+      },
+      {
         "id": "video-9qvRKkNBJFw",
         "title": "Tere Sang - coming soon - teaser",
         "youtube_url": "https://www.youtube.com/watch?v=9qvRKkNBJFw",
@@ -853,18 +865,6 @@
         "thumbnail": "https://i.ytimg.com/vi/aFlydL5FwIQ/hqdefault.jpg",
         "video_type": "official",
         "release_date": "2026-12-15",
-        "featured": true,
-        "visible": true,
-        "source": "youtube"
-      },
-      {
-        "id": "video-1fxd34xsiuM",
-        "title": "Tu Hi Tu (Official Cinematic Visualizer) -  @rahl-music   x  @SynthBeatStudio ​",
-        "youtube_url": "https://www.youtube.com/watch?v=1fxd34xsiuM",
-        "youtube_id": "1fxd34xsiuM",
-        "thumbnail": "https://i.ytimg.com/vi/1fxd34xsiuM/hqdefault.jpg",
-        "video_type": "visualizer",
-        "release_date": "2026-12-09",
         "featured": true,
         "visible": true,
         "source": "youtube"
