@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: catalogue-refresh
@@ -21,14 +22,18 @@ jobs:
         with:
           node-version: 20
       - run: node scripts/refresh-public-catalog.mjs
-      - name: Commit catalogue updates
+      - name: Commit catalogue updates and deploy them
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data uploads index.html 404.html music videos about gallery contact
+          git add data uploads index.html 404.html music listen videos about gallery contact
           if git diff --cached --quiet; then
             echo "No catalogue changes"
           else
             git commit -m "Refresh the catalogue from Spotify."
             git push
+            # A push made with the workflow token does not start pages.yml, so start it here.
+            gh workflow run pages.yml --ref main
           fi

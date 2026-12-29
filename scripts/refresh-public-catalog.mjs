@@ -401,7 +401,9 @@ function updateHtml(filePath, site) {
 
 const site = JSON.parse(readFileSync(sitePath, "utf8"));
 const previous = new Map((site.catalog?.releases || []).map((item) => [slug(item.title), item]));
-const albumIds = await discoverAlbumIds(site);
+// Releases hidden in the admin are left out of site.json, so their album IDs travel separately.
+const hiddenAlbumIds = Array.isArray(site.catalog?.hidden_album_ids) ? site.catalog.hidden_album_ids : [];
+const albumIds = [...(await discoverAlbumIds(site))].filter((id) => !hiddenAlbumIds.includes(id));
 const releases = [];
 for (const albumId of albumIds) {
   try {
@@ -413,6 +415,8 @@ for (const albumId of albumIds) {
       release.lyrics = overlay.lyrics || "";
       release.credits = overlay.credits || release.credits || "";
       release.genre = overlay.genre || release.genre || "";
+      release.moods = Array.isArray(overlay.moods) ? overlay.moods : [];
+      release.language = overlay.language || "";
       release.visible = overlay.visible !== false;
       release.featured = overlay.featured !== false;
       if (overlay.platforms?.youtube) release.platforms.youtube = overlay.platforms.youtube;
@@ -458,6 +462,7 @@ site.catalog = {
     youtube: { ok: true, count: videos.length },
   },
   releases: visible,
+  hidden_album_ids: hiddenAlbumIds,
   videos: videos.filter((item) => item.visible !== false),
   latest_release: visible[0] || null,
 };
@@ -477,7 +482,7 @@ writeFileSync(
   )
 );
 
-for (const file of ["index.html", "404.html", "music/index.html", "videos/index.html", "about/index.html", "gallery/index.html", "contact/index.html"]) {
+for (const file of ["index.html", "404.html", "music/index.html", "listen/index.html", "videos/index.html", "about/index.html", "gallery/index.html", "contact/index.html"]) {
   updateHtml(resolve(root, file), site);
 }
 
