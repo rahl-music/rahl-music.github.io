@@ -9,7 +9,7 @@
     "canonical_base_url": "https://rahl-music.github.io",
     "logo": "",
     "favicon": "/assets/brand/favicon-32.png",
-    "og_image": "/uploads/artwork/aao-chalein.jpg",
+    "og_image": "/uploads/artwork/tere-sang.jpg",
     "footer_text": "Independent music artist.",
     "copyright_year": 2026,
     "contact_email": "synthbeatstudio@gmail.com",
@@ -212,6 +212,17 @@
     ],
     "photos": [
       {
+        "id": "photo-tere-sang",
+        "album_id": "album-artwork",
+        "src": "/uploads/artwork/tere-sang.jpg",
+        "caption": "Tere Sang — official release artwork",
+        "category": "Artwork",
+        "featured": true,
+        "alt": "Tere Sang official release artwork by RAHL",
+        "source": "spotify",
+        "order": 1
+      },
+      {
         "id": "photo-spotify-artist",
         "album_id": "album-portraits",
         "src": "/uploads/profile/spotify-artist.jpg",
@@ -220,7 +231,7 @@
         "featured": true,
         "alt": "Official RAHL artist photo from Spotify",
         "source": "spotify",
-        "order": 1,
+        "order": 2,
         "created_at": "2026-12-22T20:39:04Z",
         "updated_at": "2026-12-22T20:39:04Z"
       },
@@ -233,7 +244,7 @@
         "featured": true,
         "alt": "Official RAHL artist photo from YouTube",
         "source": "youtube",
-        "order": 2,
+        "order": 3,
         "created_at": "2026-12-22T20:39:04Z",
         "updated_at": "2026-12-22T20:39:04Z"
       },
@@ -246,7 +257,7 @@
         "featured": true,
         "alt": "Official RAHL YouTube channel artwork",
         "source": "youtube",
-        "order": 3,
+        "order": 4,
         "created_at": "2026-12-22T20:39:04Z",
         "updated_at": "2026-12-22T20:39:04Z"
       },
@@ -259,7 +270,7 @@
         "featured": true,
         "alt": "Aao Chalein official release artwork by RAHL",
         "source": "spotify",
-        "order": 4,
+        "order": 5,
         "created_at": "2026-12-22T20:39:04Z",
         "updated_at": "2026-12-22T20:39:04Z"
       },
@@ -272,7 +283,7 @@
         "featured": true,
         "alt": "Tu Hi Tu official release artwork by RAHL",
         "source": "spotify",
-        "order": 5,
+        "order": 6,
         "created_at": "2026-12-22T20:39:04Z",
         "updated_at": "2026-12-22T20:39:04Z"
       },
@@ -285,7 +296,7 @@
         "featured": true,
         "alt": "Sitamgar official release artwork by RAHL",
         "source": "spotify",
-        "order": 6,
+        "order": 7,
         "created_at": "2026-12-22T20:39:04Z",
         "updated_at": "2026-12-22T20:39:04Z"
       },
@@ -296,7 +307,7 @@
         "caption": "Aahista — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 7,
+        "order": 8,
         "alt": "Aahista official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
         "updated_at": "2026-12-13T00:00:00Z",
@@ -309,7 +320,7 @@
         "caption": "Aahista (Unplugged) — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 8,
+        "order": 9,
         "alt": "Aahista Unplugged official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
         "updated_at": "2026-12-13T00:00:00Z",
@@ -322,7 +333,7 @@
         "caption": "Dil-e-Veeraa'n — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 9,
+        "order": 10,
         "alt": "Dil-e-Veeraa'n official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
         "updated_at": "2026-12-13T00:00:00Z",
@@ -335,7 +346,7 @@
         "caption": "Afsaanay — official release artwork",
         "category": "Artwork",
         "featured": false,
-        "order": 10,
+        "order": 11,
         "alt": "Afsaanay official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
         "updated_at": "2026-12-13T00:00:00Z",
@@ -348,7 +359,7 @@
         "caption": "O' Jaanaa — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 11,
+        "order": 12,
         "alt": "O' Jaanaa official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
         "updated_at": "2026-12-13T00:00:00Z",
@@ -361,7 +372,7 @@
         "caption": "Darmiyaan — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 12,
+        "order": 13,
         "alt": "Darmiyaan official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
         "updated_at": "2026-12-13T00:00:00Z",
@@ -374,7 +385,7 @@
         "caption": "Bichhad K Bhi — official release artwork",
         "category": "Artwork",
         "featured": true,
-        "order": 13,
+        "order": 14,
         "alt": "Bichhad K Bhi official release artwork by RAHL",
         "created_at": "2026-12-13T00:00:00Z",
         "updated_at": "2026-12-13T00:00:00Z",
@@ -432,12 +443,12 @@
     "pending_review_note": "These titles were listed as starting references or appear as upcoming video titles, but were not verified as current catalogue releases with complete platform data. They are not published until confirmed in Admin."
   },
   "catalog": {
-    "synced_at": "2026-12-31T19:53:48Z",
+    "synced_at": "2027-01-01T06:58:41Z",
     "sources": {
       "spotify": {
         "ok": true,
         "mode": "public_catalogue",
-        "count": 10
+        "count": 11
       },
       "youtube": {
         "ok": true,
@@ -445,6 +456,81 @@
       }
     },
     "releases": [
+      {
+        "id": "tere-sang",
+        "title": "Tere Sang",
+        "artist": "RAHL",
+        "release_type": "album",
+        "release_date": "2027-01-01",
+        "track_count": 8,
+        "duration": "3:23",
+        "artwork": "/uploads/artwork/tere-sang.jpg",
+        "featured": true,
+        "visible": true,
+        "platforms": {
+          "spotify": "https://open.spotify.com/album/7GTrGVyW60cP5HPjafGzhF",
+          "apple_music": "https://music.apple.com/us/album/tere-sang/6851480115",
+          "youtube": "https://www.youtube.com/watch?v=9qvRKkNBJFw",
+          "youtube_music": "",
+          "other": []
+        },
+        "spotify_album_id": "7GTrGVyW60cP5HPjafGzhF",
+        "spotify_track_url": "https://open.spotify.com/track/5FcRuCupzBQhHxC2p2xaCg",
+        "tracks": [
+          {
+            "title": "Dil Ki Gali",
+            "duration": "3:23",
+            "track_number": 1,
+            "spotify_track_url": "https://open.spotify.com/track/5FcRuCupzBQhHxC2p2xaCg"
+          },
+          {
+            "title": "Ishq Wala Mausam",
+            "duration": "3:04",
+            "track_number": 2,
+            "spotify_track_url": "https://open.spotify.com/track/6FBOL9x4CzFermEtPwWrhx"
+          },
+          {
+            "title": "Pehli Dafa",
+            "duration": "3:47",
+            "track_number": 3,
+            "spotify_track_url": "https://open.spotify.com/track/3mQf8YU1ZvnVZ6kf99TEP6"
+          },
+          {
+            "title": "Tere Kareeb",
+            "duration": "3:17",
+            "track_number": 4,
+            "spotify_track_url": "https://open.spotify.com/track/0cLMLB75VdiSdKDflqW2kG"
+          },
+          {
+            "title": "Tere Sang",
+            "duration": "4:39",
+            "track_number": 5,
+            "spotify_track_url": "https://open.spotify.com/track/2ajMyjAaTDE2jABlWiLXqY"
+          },
+          {
+            "title": "Teri Muskurahat",
+            "duration": "3:49",
+            "track_number": 6,
+            "spotify_track_url": "https://open.spotify.com/track/3WVDbi9YOpGdbEj8NhMcJK"
+          },
+          {
+            "title": "Tu Jo Hansi",
+            "duration": "3:41",
+            "track_number": 7,
+            "spotify_track_url": "https://open.spotify.com/track/6fac8qOsBfDQeumhMLGlrU"
+          },
+          {
+            "title": "Zara sa",
+            "duration": "3:05",
+            "track_number": 8,
+            "spotify_track_url": "https://open.spotify.com/track/0uQuNlMWbiBXthv83Wv29F"
+          }
+        ],
+        "live": true,
+        "source": "spotify_public",
+        "genre": "Alternative",
+        "credits": "℗ 2026 SynthBeatStudio"
+      },
       {
         "id": "aao-chalein",
         "title": "Aao Chalein",
@@ -1024,41 +1110,79 @@
       }
     ],
     "latest_release": {
-      "id": "aao-chalein",
-      "title": "Aao Chalein",
+      "id": "tere-sang",
+      "title": "Tere Sang",
       "artist": "RAHL",
-      "release_type": "single",
-      "release_date": "2026-12-23",
-      "track_count": 1,
-      "duration": "4:49",
-      "artwork": "/uploads/artwork/aao-chalein.jpg",
+      "release_type": "album",
+      "release_date": "2027-01-01",
+      "track_count": 8,
+      "duration": "3:23",
+      "artwork": "/uploads/artwork/tere-sang.jpg",
       "featured": true,
       "visible": true,
       "platforms": {
-        "spotify": "https://open.spotify.com/album/7augGqV3Rc8YiHEGkfOZoo",
-        "apple_music": "https://music.apple.com/us/album/aao-chalein-single/6849813495",
-        "youtube": "",
+        "spotify": "https://open.spotify.com/album/7GTrGVyW60cP5HPjafGzhF",
+        "apple_music": "https://music.apple.com/us/album/tere-sang/6851480115",
+        "youtube": "https://www.youtube.com/watch?v=9qvRKkNBJFw",
         "youtube_music": "",
         "other": []
       },
-      "spotify_album_id": "7augGqV3Rc8YiHEGkfOZoo",
-      "spotify_track_url": "https://open.spotify.com/track/5OjXrnFNVlo41xrywmNTRk",
+      "spotify_album_id": "7GTrGVyW60cP5HPjafGzhF",
+      "spotify_track_url": "https://open.spotify.com/track/5FcRuCupzBQhHxC2p2xaCg",
       "tracks": [
         {
-          "title": "Aao Chalein",
-          "duration": "4:49",
+          "title": "Dil Ki Gali",
+          "duration": "3:23",
           "track_number": 1,
-          "spotify_track_url": "https://open.spotify.com/track/5OjXrnFNVlo41xrywmNTRk"
+          "spotify_track_url": "https://open.spotify.com/track/5FcRuCupzBQhHxC2p2xaCg"
+        },
+        {
+          "title": "Ishq Wala Mausam",
+          "duration": "3:04",
+          "track_number": 2,
+          "spotify_track_url": "https://open.spotify.com/track/6FBOL9x4CzFermEtPwWrhx"
+        },
+        {
+          "title": "Pehli Dafa",
+          "duration": "3:47",
+          "track_number": 3,
+          "spotify_track_url": "https://open.spotify.com/track/3mQf8YU1ZvnVZ6kf99TEP6"
+        },
+        {
+          "title": "Tere Kareeb",
+          "duration": "3:17",
+          "track_number": 4,
+          "spotify_track_url": "https://open.spotify.com/track/0cLMLB75VdiSdKDflqW2kG"
+        },
+        {
+          "title": "Tere Sang",
+          "duration": "4:39",
+          "track_number": 5,
+          "spotify_track_url": "https://open.spotify.com/track/2ajMyjAaTDE2jABlWiLXqY"
+        },
+        {
+          "title": "Teri Muskurahat",
+          "duration": "3:49",
+          "track_number": 6,
+          "spotify_track_url": "https://open.spotify.com/track/3WVDbi9YOpGdbEj8NhMcJK"
+        },
+        {
+          "title": "Tu Jo Hansi",
+          "duration": "3:41",
+          "track_number": 7,
+          "spotify_track_url": "https://open.spotify.com/track/6fac8qOsBfDQeumhMLGlrU"
+        },
+        {
+          "title": "Zara sa",
+          "duration": "3:05",
+          "track_number": 8,
+          "spotify_track_url": "https://open.spotify.com/track/0uQuNlMWbiBXthv83Wv29F"
         }
       ],
       "live": true,
       "source": "spotify_public",
-      "description": "",
-      "lyrics": "",
-      "credits": "℗ 2026 SynthBeatStudio",
       "genre": "Alternative",
-      "moods": [],
-      "language": ""
+      "credits": "℗ 2026 SynthBeatStudio"
     }
   },
   "email_configured": false
