@@ -443,7 +443,7 @@
     "pending_review_note": "These titles were listed as starting references or appear as upcoming video titles, but were not verified as current catalogue releases with complete platform data. They are not published until confirmed in Admin."
   },
   "catalog": {
-    "synced_at": "2027-01-01T06:58:41Z",
+    "synced_at": "2027-01-01T19:54:39Z",
     "sources": {
       "spotify": {
         "ok": true,
@@ -528,8 +528,12 @@
         ],
         "live": true,
         "source": "spotify_public",
+        "description": "",
+        "lyrics": "",
+        "credits": "℗ 2026 SynthBeatStudio",
         "genre": "Alternative",
-        "credits": "℗ 2026 SynthBeatStudio"
+        "moods": [],
+        "language": ""
       },
       {
         "id": "aao-chalein",
@@ -1181,8 +1185,12 @@
       ],
       "live": true,
       "source": "spotify_public",
+      "description": "",
+      "lyrics": "",
+      "credits": "℗ 2026 SynthBeatStudio",
       "genre": "Alternative",
-      "credits": "℗ 2026 SynthBeatStudio"
+      "moods": [],
+      "language": ""
     }
   },
   "email_configured": false
