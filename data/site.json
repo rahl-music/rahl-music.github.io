@@ -443,7 +443,7 @@
     "pending_review_note": "These titles were listed as starting references or appear as upcoming video titles, but were not verified as current catalogue releases with complete platform data. They are not published until confirmed in Admin."
   },
   "catalog": {
-    "synced_at": "2027-01-01T19:54:39Z",
+    "synced_at": "2027-01-02T06:23:11Z",
     "sources": {
       "spotify": {
         "ok": true,
